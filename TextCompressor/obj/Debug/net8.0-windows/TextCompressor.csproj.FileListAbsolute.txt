@@ -1,0 +1,16 @@
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.AssemblyInfo.cs
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\bin\Debug\net8.0-windows\TextCompressor.exe
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\bin\Debug\net8.0-windows\TextCompressor.deps.json
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\bin\Debug\net8.0-windows\TextCompressor.runtimeconfig.json
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\bin\Debug\net8.0-windows\TextCompressor.dll
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\bin\Debug\net8.0-windows\TextCompressor.pdb
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.dll
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\refint\TextCompressor.dll
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.pdb
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.genruntimeconfig.cache
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\ref\TextCompressor.dll
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.UI.MainForm.resources
+C:\Users\User\OneDrive\Escritorio\Datos II\TextCompressor\obj\Debug\net8.0-windows\TextCompressor.csproj.GenerateResource.cache

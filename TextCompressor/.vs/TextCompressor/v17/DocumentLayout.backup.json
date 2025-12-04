@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\services\\compressorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:services\\compressorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\compression\\lz78algorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:compression\\lz78algorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\compression\\lz77algorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:compression\\lz77algorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\compression\\compressionalgorithmtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:compression\\compressionalgorithmtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\services\\compressionstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:services\\compressionstats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\models\\myziparchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:models\\myziparchive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\models\\myzipentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:models\\myzipentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\compression\\huffmanalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:compression\\huffmanalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\compression\\icompressionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:compression\\icompressionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|c:\\users\\user\\onedrive\\escritorio\\datos ii\\textcompressor\\textcompressor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C3C8453-99F9-499A-A639-58611C600F90}|TextCompressor.csproj|solutionrelative:textcompressor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Lz77Algorithm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\Lz77Algorithm.cs",
+              "RelativeDocumentMoniker": "Compression\\Lz77Algorithm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\Lz77Algorithm.cs*",
+              "RelativeToolTip": "Compression\\Lz77Algorithm.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:17.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lz78Algorithm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\Lz78Algorithm.cs",
+              "RelativeDocumentMoniker": "Compression\\Lz78Algorithm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\Lz78Algorithm.cs*",
+              "RelativeToolTip": "Compression\\Lz78Algorithm.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:25.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyZipEntry.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Models\\MyZipEntry.cs",
+              "RelativeDocumentMoniker": "Models\\MyZipEntry.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Models\\MyZipEntry.cs",
+              "RelativeToolTip": "Models\\MyZipEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:39.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyZipArchive.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Models\\MyZipArchive.cs",
+              "RelativeDocumentMoniker": "Models\\MyZipArchive.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Models\\MyZipArchive.cs",
+              "RelativeToolTip": "Models\\MyZipArchive.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:46.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompressionStats.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Services\\CompressionStats.cs",
+              "RelativeDocumentMoniker": "Services\\CompressionStats.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Services\\CompressionStats.cs",
+              "RelativeToolTip": "Services\\CompressionStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:25:00.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompressorService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Services\\CompressorService.cs",
+              "RelativeDocumentMoniker": "Services\\CompressorService.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Services\\CompressorService.cs*",
+              "RelativeToolTip": "Services\\CompressorService.cs*",
+              "ViewState": "AgIAAFYAAAAAAAAAAIAwwHUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:25:08.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAApwAYBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:38:54.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompressionAlgorithmType.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\CompressionAlgorithmType.cs",
+              "RelativeDocumentMoniker": "Compression\\CompressionAlgorithmType.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\CompressionAlgorithmType.cs*",
+              "RelativeToolTip": "Compression\\CompressionAlgorithmType.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:23:49.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HuffmanAlgorithm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\HuffmanAlgorithm.cs",
+              "RelativeDocumentMoniker": "Compression\\HuffmanAlgorithm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\HuffmanAlgorithm.cs",
+              "RelativeToolTip": "Compression\\HuffmanAlgorithm.cs",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAmwB4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:24:09.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICompressionAlgorithm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\ICompressionAlgorithm.cs",
+              "RelativeDocumentMoniker": "Compression\\ICompressionAlgorithm.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Compression\\ICompressionAlgorithm.cs",
+              "RelativeToolTip": "Compression\\ICompressionAlgorithm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:23:05.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:23:28.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TextCompressor",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\TextCompressor.csproj",
+              "RelativeDocumentMoniker": "TextCompressor.csproj",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Escritorio\\Datos II\\TextCompressor\\TextCompressor.csproj",
+              "RelativeToolTip": "TextCompressor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T23:22:29.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
